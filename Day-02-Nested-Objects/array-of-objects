@@ -1,0 +1,16 @@
+// Day 2 Practice
+
+const products = [
+  {
+    id: 1,
+    name: "Nike Hoodie",
+    price: 2999,
+  },
+  {
+    id: 2,
+    name: "Adidas Shoes",
+    price: 4999,
+  },
+];
+
+console.log(products);
