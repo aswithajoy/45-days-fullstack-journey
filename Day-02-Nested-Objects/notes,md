@@ -1,0 +1,28 @@
+# Day 2 - Nested Objects & Arrays of Objects
+
+## Topics Covered
+
+- Nested Objects
+- Arrays of Objects
+- Product vs Product[]
+- Reading Nested Properties
+- Common Debugging Errors
+
+## Key Learnings
+
+- Nested objects represent real-world relationships.
+- Arrays of objects are used to store collections of data.
+- Every product, user, order, and student list is usually an array of objects.
+- Dot notation can be chained to access nested values.
+- "Cannot read properties of undefined" usually means an object doesn't exist yet.
+
+## Examples
+
+- Student
+- Product
+- Seller
+- Address
+
+## Takeaway
+
+Today I learned how React applications receive and work with complex API responses.
